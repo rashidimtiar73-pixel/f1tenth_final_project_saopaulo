@@ -1,0 +1,41 @@
+{
+  "track": "SaoPaulo",
+  "spacing_m": 5.0,
+  "robots": [
+    {
+      "namespace": "ego_racecar",
+      "label": "Ego (Rear)",
+      "s_m": 0.0,
+      "x": 0.0,
+      "y": 0.0,
+      "theta": -1.3134
+    },
+    {
+      "namespace": "opp1_racecar",
+      "label": "Opp 1 (+5m)",
+      "s_m": 5.0,
+      "x": 1.2457,
+      "y": -4.8423,
+      "theta": -1.3033,
+      "dist_from_prev_m": 5.0
+    },
+    {
+      "namespace": "opp2_racecar",
+      "label": "Opp 2 (+10m)",
+      "s_m": 10.0,
+      "x": 2.5782,
+      "y": -9.6614,
+      "theta": -1.3058,
+      "dist_from_prev_m": 4.9999
+    },
+    {
+      "namespace": "opp3_racecar",
+      "label": "Opp 3 (+15m)",
+      "s_m": 15.0,
+      "x": 3.8923,
+      "y": -14.4856,
+      "theta": -1.3027,
+      "dist_from_prev_m": 5.0
+    }
+  ]
+}

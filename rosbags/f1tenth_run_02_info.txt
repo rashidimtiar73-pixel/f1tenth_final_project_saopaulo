@@ -1,0 +1,30 @@
+
+Files:             f1tenth_run_02_0.db3
+Bag size:          85.0 MiB
+Storage id:        sqlite3
+Duration:          14.779930281s
+Start:             Dec  7 2026 12:12:45.346810375 (1796613165.346810375)
+End:               Dec  7 2026 12:13:00.126740656 (1796613180.126740656)
+Messages:          100134
+Topic information: Topic: /opp3_drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 3017 | Serialization Format: cdr
+                   Topic: /drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 3017 | Serialization Format: cdr
+                   Topic: /opp1_drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 3017 | Serialization Format: cdr
+                   Topic: /ftg_hud_marker | Type: visualization_msgs/msg/Marker | Count: 3017 | Serialization Format: cdr
+                   Topic: /opp2_drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 3017 | Serialization Format: cdr
+                   Topic: /events/write_split | Type: rosbag2_interfaces/msg/WriteSplitEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 3269 | Serialization Format: cdr
+                   Topic: /ftg_path | Type: nav_msgs/msg/Path | Count: 24 | Serialization Format: cdr
+                   Topic: /parameter_events | Type: rcl_interfaces/msg/ParameterEvent | Count: 0 | Serialization Format: cdr
+                   Topic: /opp3_racecar/odom | Type: nav_msgs/msg/Odometry | Count: 3269 | Serialization Format: cdr
+                   Topic: /ftg_trajectory_marker | Type: visualization_msgs/msg/Marker | Count: 24 | Serialization Format: cdr
+                   Topic: /opp1_scan | Type: sensor_msgs/msg/LaserScan | Count: 3269 | Serialization Format: cdr
+                   Topic: /opp1_racecar/odom | Type: nav_msgs/msg/Odometry | Count: 3269 | Serialization Format: cdr
+                   Topic: /rosout | Type: rcl_interfaces/msg/Log | Count: 30 | Serialization Format: cdr
+                   Topic: /opp3_scan | Type: sensor_msgs/msg/LaserScan | Count: 3269 | Serialization Format: cdr
+                   Topic: /opp1_racecar/opp_odom | Type: nav_msgs/msg/Odometry | Count: 3269 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 52281 | Serialization Format: cdr
+                   Topic: /ego_racecar/odom | Type: nav_msgs/msg/Odometry | Count: 3269 | Serialization Format: cdr
+                   Topic: /opp2_racecar/odom | Type: nav_msgs/msg/Odometry | Count: 3269 | Serialization Format: cdr
+                   Topic: /opp2_scan | Type: sensor_msgs/msg/LaserScan | Count: 3269 | Serialization Format: cdr
+                   Topic: /ego_racecar/opp_odom | Type: nav_msgs/msg/Odometry | Count: 3269 | Serialization Format: cdr
+

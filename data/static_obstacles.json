@@ -1,0 +1,77 @@
+{
+  "track": "SaoPaulo",
+  "total_length_m": 344.27,
+  "num_obstacles": 5,
+  "obstacles": [
+    {
+      "id": 1,
+      "name": "Obstacle_1",
+      "s_m": 20.01,
+      "side": "left",
+      "lateral_offset_m": 0.4,
+      "size_m": 0.42,
+      "x": 5.6016,
+      "y": -19.2108,
+      "theta": -1.3068,
+      "centerline_x": 5.2154,
+      "centerline_y": -19.3152,
+      "curvature": 0.00034
+    },
+    {
+      "id": 2,
+      "name": "Obstacle_2",
+      "s_m": 84.78,
+      "side": "right",
+      "lateral_offset_m": -0.4,
+      "size_m": 0.42,
+      "x": 42.3282,
+      "y": 6.6296,
+      "theta": 1.3209,
+      "centerline_x": 41.9406,
+      "centerline_y": 6.7285,
+      "curvature": 0.0
+    },
+    {
+      "id": 3,
+      "name": "Obstacle_3",
+      "s_m": 152.38,
+      "side": "left",
+      "lateral_offset_m": 0.4,
+      "size_m": 0.42,
+      "x": 19.304,
+      "y": 17.433,
+      "theta": -2.1971,
+      "centerline_x": 18.9799,
+      "centerline_y": 17.6675,
+      "curvature": 0.00038
+    },
+    {
+      "id": 4,
+      "name": "Obstacle_4",
+      "s_m": 250.27,
+      "side": "right",
+      "lateral_offset_m": -0.4,
+      "size_m": 0.42,
+      "x": 26.7626,
+      "y": 43.9202,
+      "theta": 1.025,
+      "centerline_x": 26.4207,
+      "centerline_y": 44.1278,
+      "curvature": 5e-05
+    },
+    {
+      "id": 5,
+      "name": "Obstacle_5",
+      "s_m": 308.66,
+      "side": "left",
+      "lateral_offset_m": 0.4,
+      "size_m": 0.42,
+      "x": -2.0644,
+      "y": 35.0653,
+      "theta": -1.781,
+      "centerline_x": -2.4556,
+      "centerline_y": 35.1488,
+      "curvature": 8e-05
+    }
+  ]
+}

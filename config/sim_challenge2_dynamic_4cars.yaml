@@ -1,0 +1,69 @@
+# ==============================================================================
+# FILE: config/sim_challenge2_dynamic_4cars.yaml
+# PURPOSE:
+#   ROS 2 (Robot Operating System 2) parameter file for `gym_bridge` in
+#   Challenge 2 (Dynamic Obstacle Challenge — 4 Robots spaced 5.00 m apart
+#   along Sao Paulo, with Ego [Main Vehicle] starting at the REAR).
+# ==============================================================================
+bridge:
+  ros__parameters:
+    # Ego (Main Controlled Vehicle — starts at rear of formation, s = 0.0 m)
+    ego_namespace: 'ego_racecar'
+    ego_scan_topic: 'scan'
+    ego_odom_topic: 'odom'
+    ego_opp_odom_topic: 'opp_odom'
+    ego_drive_topic: 'drive'
+
+    # Opp1 (Opponent 1 — starts +5.00 m ahead of Ego)
+    opp_namespace: 'opp1_racecar'
+    opp_scan_topic: 'opp1_scan'
+    opp_odom_topic: 'odom'
+    opp_ego_odom_topic: 'opp_odom'
+    opp_drive_topic: 'opp1_drive'
+
+    # Opp2 (Opponent 2 — starts +10.00 m ahead of Ego, +5.00 m ahead of Opp1)
+    opp2_namespace: 'opp2_racecar'
+    opp2_scan_topic: 'opp2_scan'
+    opp2_odom_topic: 'odom'
+    opp2_drive_topic: 'opp2_drive'
+
+    # Opp3 (Opponent 3 — starts +15.00 m ahead of Ego, +5.00 m ahead of Opp2)
+    opp3_namespace: 'opp3_racecar'
+    opp3_scan_topic: 'opp3_scan'
+    opp3_odom_topic: 'odom'
+    opp3_drive_topic: 'opp3_drive'
+
+    # LiDAR (Light Detection and Ranging) sensor configuration shared by all 4 robots
+    scan_distance_to_base_link: 0.0
+    scan_fov: 4.7                    # 4.7 rad (~270 deg) FOV (Field of View)
+    scan_beams: 1080                 # 1080 laser beams per 2D scan
+
+    # Clean Sao Paulo circuit map (without static boxes; the 3 extra robots are dynamic obstacles)
+    map_path: '/home/user/F1Tenth-Repository/src/f1tenth_gym_ros/maps/SaoPaulo_map'
+    map_img_ext: '.png'
+
+    # 4 simultaneous agents: 1 Ego + 3 Opponent robots
+    num_agent: 4
+
+    # Ego starting pose (s = 0.0 m — REAR of formation)
+    sx: 0.0
+    sy: 0.0
+    stheta: -1.3134
+
+    # Opponent 1 starting pose (s = +5.00 m ahead of Ego)
+    sx1: 1.2457
+    sy1: -4.8423
+    stheta1: -1.3033
+
+    # Opponent 2 starting pose (s = +10.00 m ahead of Ego)
+    sx2: 2.5782
+    sy2: -9.6614
+    stheta2: -1.3058
+
+    # Opponent 3 starting pose (s = +15.00 m ahead of Ego)
+    sx3: 3.8923
+    sy3: -14.4856
+    stheta3: -1.3027
+
+    # Disable manual keyboard teleop (teleoperation)
+    kb_teleop: false
